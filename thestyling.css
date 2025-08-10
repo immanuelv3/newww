@@ -1,32 +1,38 @@
-body {margin:0;font-family:Arial}
+
+
+body {margin:0;padding:0;
+  font-family:Arial}
+
+
 
 .topnav {
-  overflow: hidden;
+  display: flex;
+  overflow: visible;
   background-color: rgb(133, 59, 172);
-}
-
-.topnav a {
-  float: left;
-  display: block;
   color: #f2f2f2;
-  text-align: center;
-  padding: 14px 16px;
+  text-align: left;
+  width: 100%;
+ text-align: left;
   text-decoration: none;
-  font-size: 17px;
+  align-items: left;
+top: 0;
+left: 0;
+
 }
+/* float: left; komisch: es geht mit bei start, aber nicht bei social media
+ */
+
 
 .active {
   background-color: #04AA6D;
   color: white;
 }
 
-.topnav .icon {
-  display: none;
-}
+
 
 
 .dropbtn {
-  background-color: purple;
+  background-color: rgb(133, 59, 172);
   color: white;
   padding: 16px;
   font-size: 16px;
@@ -34,8 +40,10 @@ body {margin:0;font-family:Arial}
 }
 
 .dropdown {
-  position: absolute;
-  display: ;
+  display: inline-block;
+  position: relative;
+  vertical-align: top;
+
 }
 
 .dropdown-content {
@@ -47,15 +55,15 @@ body {margin:0;font-family:Arial}
   z-index: 1;
 }
 
-.dropdown-content a {
+.dropdown-content a{
   color: black;
   padding: 12px 16px;
   text-decoration: none;
   display: block;
 }
 
-.dropdown-content a:hover {background-color: #ddd;}
+.dropdown-content:hover {background-color: #ddd;}
 
-.dropdown:hover .dropdown-content {display: block;}
+.dropdown:hover .dropdown-content {display: block; position: center;}
 
 .dropdown:hover .dropbtn {background-color: purple;}
